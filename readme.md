@@ -72,10 +72,6 @@ The project includes a sample sales dataset containing:
 
 ## Dashboard Output
 The dashboard displays interactive sales metrics and visualizations to help understand sales performance.
-## Dashboard Screenshots
-
-### Dashboard Overview
-![Dashboard Overview](screenshots/datase/sales_dashboard.png)
 
 ## Project Status
 Completed – Functional Streamlit Sales Dashboard.
